@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "812592121689",
+    "project_id": "newswatch-eb502",
+    "storage_bucket": "newswatch-eb502.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:812592121689:android:69a2b27ef8f1a46ed06e48",
+        "android_client_info": {
+          "package_name": "com.example.cie"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCbebQTpSO70Xa2OBnfuA65DRAmHhrsYvk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
